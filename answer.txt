@@ -1,0 +1,15 @@
+1. Shebang line in python : The shebang line #!/usr/bin/env python3 tells the operating system which interpreter to use to run the script. It allows the Python program to be executed directly from the terminal without explicitly typing python3, making the script behave like a standalone program.
+2. Running python without using pyhton command : After making the script executable (chmod +x hello.py), I ran it directly with ./hello.py. The shebang line directed the system to the correct interpreter.
+3. Why python can run directly but C requires compilation first : - Pyhton is an interpreted language as it reads the code line by line and executes ir directly.
+								  - C is a compiled language. The code must first be transformed into machine code by a compiler (gcc) before it can run.
+4. Difference between an interpreter and a compiler : - Interpreter executes the code line by line and errors are caught during execution.
+						      - Translates the entire program into machine code first and  errors are detected during compilation and the program is run after compilation.
+5. Commands used to run python :
+				- nano hello.py
+				- #!/usr/bin/env python3 (Shebang line)
+				- chmod +x hello.py
+				- ./hello.py 
+6. Commands used to run and compile C :
+					- nano hello.c
+					- gcc hello.c -o hello
+					- ./hello
